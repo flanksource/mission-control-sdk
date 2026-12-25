@@ -8,3 +8,13 @@ overrides:
 
 allowBuilds:
   esbuild: true
+
+packageExtensions:
+  # country-flag-icons imports react without declaring it, so the global virtual
+  # store does not link it and the React tests cannot load clicky-ui.
+  country-flag-icons:
+    peerDependencies:
+      react: "*"
+    peerDependenciesMeta:
+      react:
+        optional: true

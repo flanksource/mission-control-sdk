@@ -26,8 +26,8 @@
   },
   "types": "./dist/index.d.ts",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "check": "tsc -p tsconfig.json --noEmit",
+    "build": "tsrs -p tsconfig.json",
+    "check": "tsrs -p tsconfig.json --noEmit",
     "test": "vitest run",
     "clean": "trash dist || true"
   },
@@ -39,7 +39,7 @@
     "jsdom": "^25.0.1",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "typescript": "^5.8.3",
+    "tsrs": "7.1.0",
     "vitest": "^4.1.11"
   },
   "peerDependencies": {
